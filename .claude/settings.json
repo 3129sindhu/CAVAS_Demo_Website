@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ubwp.buffalo.edu)",
+      "WebSearch",
+      "WebFetch(domain:icave2.cse.buffalo.edu)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.buffalo.edu)",
+      "WebFetch(domain:www.youtube.com)"
+    ]
+  }
+}

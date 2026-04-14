@@ -1,0 +1,16 @@
+export const C = {
+  blue: '#005BBB',
+  bd: '#003D7A',
+  bdr: '#002A54',
+  bl: '#E8F0FE',
+  gold: '#FFB81C',
+  gl: '#FFF3D6',
+  teal: '#00A3AD',
+  g50: '#F8F9FB',
+  g100: '#F2F4F7',
+  g200: '#E4E7EC',
+  g300: '#D0D5DD',
+  g500: '#667085',
+  g700: '#344054',
+  g900: '#101828',
+}
